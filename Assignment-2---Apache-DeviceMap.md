@@ -1,5 +1,14 @@
-Apache DeviceMap
+# Apache DeviceMap
 Apache DeviceMap is the project that belongs to the mobile categories. It is written in Java language. The project is creating a data repository that contains devices attributes, related browsers and the operating systems. DeviceMap supports multiple languages, including Java, C#, VB.Net, and Javascript on the client side through BrowserMap. The project also maintains an API to classify this attributes.
+
+## Project Sponsors
+
+## Project Contributors
+
+## Incubation / Governance Process 
+
+## Project Communication
+
 
   The sponsor of this project isn’t specified. However, we can see the well-known IT companies are the Platinum sponsors of the foundation. For example, Google, Facebook, Yahoo and Microsoft are all donating more than US$100k per year for the operation of the foundation. At the same time, by tracking the project team of DeviceMap, I found out that two Project Management Committee Members are working for Adobe, together with few team members. As a result, I can believe Adobe may also be one of the sponsors in this project.
 
